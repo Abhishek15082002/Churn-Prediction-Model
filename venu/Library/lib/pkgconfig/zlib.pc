@@ -1,0 +1,13 @@
+prefix=C:/Users/DELL/OneDrive/Desktop/Deep Learning/Project 1/venu/Library
+exec_prefix=C:/Users/DELL/OneDrive/Desktop/Deep Learning/Project 1/venu/Library
+libdir=C:/Users/DELL/OneDrive/Desktop/Deep Learning/Project 1/venu/Library/lib
+sharedlibdir=C:/Users/DELL/OneDrive/Desktop/Deep Learning/Project 1/venu/Library/lib
+includedir=C:/Users/DELL/OneDrive/Desktop/Deep Learning/Project 1/venu/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

@@ -1,0 +1,12 @@
+prefix=c:/Users/DELL/OneDrive/Desktop/Deep Learning/Project 1/venu/Library
+exec_prefix=c:/Users/DELL/OneDrive/Desktop/Deep Learning/Project 1/venu/Library
+libdir=c:/Users/DELL/OneDrive/Desktop/Deep Learning/Project 1/venu/Library/lib
+includedir=c:/Users/DELL/OneDrive/Desktop/Deep Learning/Project 1/venu/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: -lstdc++ 
+Requires.private: 
+Cflags: -I${includedir} 
